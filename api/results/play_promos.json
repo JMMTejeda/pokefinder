@@ -1,12 +1,12 @@
 {
- "at": 1794163162157,
+ "at": 1797192224214,
  "search": {
   "id": "play_promos",
   "kind": "group",
   "label": "Play Promos",
   "group": "play_promos",
   "query": null,
-  "updated": "2026-11-08T19:18+01:00",
+  "updated": "2026-12-13T20:13+01:00",
   "created": "2026-10-24T19:35+02:00",
   "status": "done",
   "pokemon": [
@@ -24,25 +24,60 @@
     "GempireCards (eBay worldwide and auction houses)",
     "Card Rush (Japan)",
     "Yahoo! Auctions Japan (read through Buyee)",
-    "Hareruya2 (Japan, card shop)",
     "PayPay Flea Market (Japan, read through Buyee)",
     "Yahoo! Shopping Japan (small shops, read through Buyee)",
-    "Rakuten Ichiba (Japan, card shops)",
-    "Wallapop (Spain)"
+    "Wallapop (Spain)",
+    "Vinted (Spain)"
    ]
   },
-  "count": 24,
+  "count": 36,
   "cardmarket": [],
-  "min_eur": 2743.68,
-  "run_text": "Sunday 8 November 2026 at 19:18 Madrid time",
+  "min_eur": 2206.69,
+  "run_text": "Sunday 13 December 2026 at 20:13 Madrid time",
   "thumbs": [
+   "https://i.ebayimg.com/images/g/zocAAeSwmq1rEwvi/s-l225.jpg",
+   "https://i.ebayimg.com/images/g/y3gAAeSwXq1rEwpB/s-l225.jpg",
    "https://cdn.snkrdunk.com/apparel_used_listings/52975db6-91fa-4491-92cd-6d4f426b4ed4/5525616.jpeg?size=l",
-   "https://i.ebayimg.com/images/g/BIYAAeSwKzZqWyNf/s-l1600.jpg",
-   "https://i.ebayimg.com/images/g/1dgAAeSwZe9q4Xrc/s-l1600.jpg",
-   "https://i.ebayimg.com/images/g/xAoAAeSwffVqzptG/s-l1600.jpg"
+   "https://i.ebayimg.com/images/g/zAsAAeSw9ZFrCXwP/s-l225.jpg"
   ]
  },
  "listings": [
+  {
+   "i": "ebay:168905376984",
+   "t": "Vaporeon Gold Star 022/PLAY 2005 Japanese Players Club Promo Moderately Played",
+   "u": "https://www.ebay.es/itm/168905376984",
+   "p": 2206.69,
+   "o": "GBP 1842.70",
+   "s": "eBay",
+   "r": "UK",
+   "c": "GB",
+   "sa": "buy",
+   "n": 1,
+   "k": [
+    "Vaporeon"
+   ],
+   "f": "2026-12-13T19:54+01:00",
+   "x": "https://i.ebayimg.com/images/g/zocAAeSwmq1rEwvi/s-l225.jpg",
+   "cd": "Vaporeon ☆"
+  },
+  {
+   "i": "ebay:168905367095",
+   "t": "Flareon Gold Star 024/PLAY 2005 Japanese Players Club Promo Moderately Played",
+   "u": "https://www.ebay.es/itm/168905367095",
+   "p": 2450.99,
+   "o": "GBP 2046.70",
+   "s": "eBay",
+   "r": "UK",
+   "c": "GB",
+   "sa": "buy",
+   "n": 1,
+   "k": [
+    "Flareon"
+   ],
+   "f": "2026-12-13T19:54+01:00",
+   "x": "https://i.ebayimg.com/images/g/y3gAAeSwXq1rEwpB/s-l225.jpg",
+   "cd": "Flareon ☆"
+  },
   {
    "i": "snkrdunk:snkr52037887",
    "t": "シャワーズ☆: プロモ[PCG-P 022/PLAY](プロモーションカード「プレイヤーズけいけんち 10000~19990EXPプレゼントカード」) [C]",
@@ -60,6 +95,44 @@
    "f": "2026-10-28T11:35+01:00",
    "x": "https://cdn.snkrdunk.com/apparel_used_listings/52975db6-91fa-4491-92cd-6d4f426b4ed4/5525616.jpeg?size=l",
    "cd": "Vaporeon ☆"
+  },
+  {
+   "i": "ebay:198849238315",
+   "t": "Vaporeon Gold Star 022/PLAY Players Club Promo 2005 Japanese Holo Pokémon Card",
+   "u": "https://www.ebay.es/itm/198849238315",
+   "p": 3060.51,
+   "o": "GBP 2555.68",
+   "s": "eBay",
+   "r": "UK",
+   "c": "GB",
+   "sa": "buy",
+   "n": 1,
+   "k": [
+    "Vaporeon"
+   ],
+   "f": "2026-12-13T19:54+01:00",
+   "x": "https://i.ebayimg.com/images/g/zAsAAeSw9ZFrCXwP/s-l225.jpg",
+   "cd": "Vaporeon ☆"
+  },
+  {
+   "i": "cardmarket:765702",
+   "t": "Jolteon Gold Star",
+   "u": "https://www.cardmarket.com/es/Pokemon/Products/Search?searchString=Jolteon%20Gold%20Star",
+   "p": 3500.0,
+   "s": "Cardmarket",
+   "r": "EU",
+   "g": "PSA 9",
+   "gr": "PSA",
+   "sa": "buy",
+   "k": [
+    "Jolteon"
+   ],
+   "f": "2026-12-12",
+   "x": "https://i.ebayimg.com/images/g/X0cAAeSwauVrFX5F/s-l225.jpg",
+   "e": "Unlimited",
+   "cd": "Jolteon ☆",
+   "gc": 1,
+   "cmt": "desde 3.500,00 € · tendencia 899,00 €"
   },
   {
    "i": "ebay:127424779340",
@@ -102,7 +175,7 @@
    "i": "cardmarket:765690",
    "t": "Vaporeon Gold Star",
    "u": "https://www.cardmarket.com/es/Pokemon/Products/Search?searchString=Vaporeon%20Gold%20Star",
-   "p": 6000.0,
+   "p": 5000.0,
    "s": "Cardmarket",
    "r": "EU",
    "g": "BGS 9.5",
@@ -111,31 +184,137 @@
    "k": [
     "Vaporeon"
    ],
-   "f": "2026-11-07",
-   "x": "https://i.ebayimg.com/images/g/xAoAAeSwffVqzptG/s-l1600.jpg",
+   "f": "2026-12-12",
+   "x": "https://i.ebayimg.com/images/g/sdUAAeSwTvtq~qAE/s-l225.jpg",
    "cd": "Vaporeon ☆",
    "gc": 1,
-   "cmt": "desde 6.000,00 € · tendencia 990,00 €"
+   "cmt": "desde 5.000,00 € · tendencia 990,00 €"
   },
   {
-   "i": "cardmarket:765702",
-   "t": "Jolteon Gold Star",
-   "u": "https://www.cardmarket.com/es/Pokemon/Products/Search?searchString=Jolteon%20Gold%20Star",
-   "p": 6000.0,
-   "s": "Cardmarket",
-   "r": "EU",
-   "g": "PSA 9",
-   "gr": "PSA",
+   "i": "ebay:267865151110",
+   "t": "2005 Pokemon Japanese Play Jolteon Gold Star Promo #023 BGS 9 New cert",
+   "u": "https://www.ebay.es/itm/267865151110",
+   "p": 6726.43,
+   "o": "USD 7278.00",
+   "s": "eBay",
+   "r": "AM",
+   "c": "US",
+   "g": "BGS 9",
+   "gr": "BGS",
    "sa": "buy",
+   "n": 1,
    "k": [
     "Jolteon"
    ],
-   "f": "2026-11-07",
-   "x": "https://i.ebayimg.com/images/g/5S4AAeSwXFhqpSh0/s-l1600.jpg",
-   "e": "Unlimited",
+   "f": "2026-12-13T19:54+01:00",
+   "x": "https://i.ebayimg.com/images/g/X0cAAeSwauVrFX5F/s-l225.jpg",
    "cd": "Jolteon ☆",
-   "gc": 1,
-   "cmt": "desde 6.000,00 € · tendencia 899,00 €"
+   "gc": 1
+  },
+  {
+   "i": "ebay:407375159007",
+   "t": "PSA 9 Vaporeon Gold Star 10,000 PTS 022/Play Promo Holo Japanese 2005 From Japan",
+   "u": "https://www.ebay.es/itm/407375159007",
+   "p": 6862.29,
+   "o": "USD 7425.00",
+   "s": "eBay",
+   "r": "JP",
+   "c": "JP",
+   "g": "PSA 9",
+   "gr": "PSA",
+   "sa": "buy",
+   "n": 1,
+   "k": [
+    "Vaporeon"
+   ],
+   "f": "2026-12-13T19:54+01:00",
+   "x": "https://i.ebayimg.com/images/g/sdUAAeSwTvtq~qAE/s-l225.jpg",
+   "e": "Unlimited",
+   "cd": "Vaporeon ☆",
+   "gc": 1
+  },
+  {
+   "i": "ebay:147683929918",
+   "t": "PSA 9 Jolteon Gold Star Promo PCG-P 023/PLAY 2005 Pokemon Card Japanese",
+   "u": "https://www.ebay.es/itm/147683929918",
+   "p": 12801.58,
+   "o": "USD 13851.31",
+   "s": "eBay",
+   "r": "JP",
+   "c": "JP",
+   "g": "PSA 9",
+   "gr": "PSA",
+   "sa": "buy",
+   "n": 1,
+   "k": [
+    "Jolteon"
+   ],
+   "f": "2026-12-13T19:54+01:00",
+   "x": "https://i.ebayimg.com/images/g/X3wAAeSwSP5q-6R0/s-l225.jpg",
+   "cd": "Jolteon ☆"
+  },
+  {
+   "i": "ebay:147684038196",
+   "t": "PSA 9 Jolteon Gold Star Promo PCG-P 023/PLAY 2005 Pokemon Card Japanese",
+   "u": "https://www.ebay.es/itm/147684038196",
+   "p": 13161.2,
+   "s": "eBay",
+   "r": "JP",
+   "c": "JP",
+   "g": "PSA 9",
+   "gr": "PSA",
+   "sa": "buy",
+   "n": 1,
+   "k": [
+    "Jolteon"
+   ],
+   "f": "2026-12-13T19:54+01:00",
+   "x": "https://i.ebayimg.com/images/g/X3wAAeSwSP5q-6R0/s-l225.jpg",
+   "cd": "Jolteon ☆"
+  },
+  {
+   "i": "ebay:800937386210",
+   "t": "PSA 9 Vaporeon Gold Star 10,000 PTS 022/Play Promo Holo Japanese 2005",
+   "u": "https://www.ebay.es/itm/800937386210",
+   "p": 15988.91,
+   "o": "USD 17300.00",
+   "s": "eBay",
+   "r": "JP",
+   "c": "JP",
+   "g": "PSA 9",
+   "gr": "PSA",
+   "sa": "buy",
+   "n": 1,
+   "k": [
+    "Vaporeon"
+   ],
+   "f": "2026-12-13T19:54+01:00",
+   "x": "https://i.ebayimg.com/images/g/sdUAAeSwTvtq~qAE/s-l225.jpg",
+   "e": "Unlimited",
+   "cd": "Vaporeon ☆",
+   "gc": 1
+  },
+  {
+   "i": "ebay:800964641416",
+   "t": "PSA 9 Vaporeon Gold Star 022/PLAY 10,000 Pts Players Promo 2005 Japanese Pokemon",
+   "u": "https://www.ebay.es/itm/800964641416",
+   "p": 16012.94,
+   "o": "USD 17326.00",
+   "s": "eBay",
+   "r": "JP",
+   "c": "JP",
+   "g": "PSA 9",
+   "gr": "PSA",
+   "sa": "buy",
+   "n": 1,
+   "k": [
+    "Vaporeon"
+   ],
+   "f": "2026-12-13T19:54+01:00",
+   "x": "https://i.ebayimg.com/images/g/dGwAAeSwLjJrBrfb/s-l225.jpg",
+   "e": "Unlimited",
+   "cd": "Vaporeon ☆",
+   "gc": 1
   },
   {
    "i": "ebay:257738357076",
@@ -182,22 +361,23 @@
    "gc": 1
   },
   {
-   "i": "ebay:287646284548",
-   "t": "Pokemon Vaporeon Gold Star Play Promo 022 10,000 Pts. Japanese PSA 10 Gem Mint",
-   "u": "https://www.ebay.es/itm/287646284548",
-   "p": 31362.01,
-   "o": "USD 35,000.00",
+   "i": "ebay:820389074110",
+   "t": "Vaporeon Gold Star Holo Play Promo 10,000 Pts Japanese Pokemon #022 [PSA 10]",
+   "u": "https://www.ebay.es/itm/820389074110",
+   "p": 25923.13,
+   "o": "USD 28048.83",
    "s": "eBay",
-   "r": "AM",
-   "c": "US",
+   "r": "OTHER",
+   "c": "AU",
    "g": "PSA 10",
    "gr": "PSA",
    "sa": "buy",
+   "n": 1,
    "k": [
     "Vaporeon"
    ],
-   "f": "2026-10-15T14:28+02:00",
-   "x": "https://i.ebayimg.com/images/g/xAoAAeSwffVqzptG/s-l1600.jpg",
+   "f": "2026-12-13T19:54+01:00",
+   "x": "https://i.ebayimg.com/images/g/mlcAAeSwPONrBGlB/s-l225.jpg",
    "e": "Unlimited",
    "cd": "Vaporeon ☆",
    "gc": 1
@@ -219,6 +399,27 @@
    ],
    "f": "2026-10-15T14:28+02:00",
    "x": "https://i.ebayimg.com/images/g/xIYAAeSwRDlof~Sq/s-l1600.jpg",
+   "e": "Unlimited",
+   "cd": "Vaporeon ☆",
+   "gc": 1
+  },
+  {
+   "i": "ebay:287646284548",
+   "t": "Pokemon Vaporeon Gold Star Play Promo 022 10,000 Pts. Japanese PSA 10 Gem Mint",
+   "u": "https://www.ebay.es/itm/287646284548",
+   "p": 31362.01,
+   "o": "USD 35,000.00",
+   "s": "eBay",
+   "r": "AM",
+   "c": "US",
+   "g": "PSA 10",
+   "gr": "PSA",
+   "sa": "buy",
+   "k": [
+    "Vaporeon"
+   ],
+   "f": "2026-10-15T14:28+02:00",
+   "x": "https://i.ebayimg.com/images/g/xAoAAeSwffVqzptG/s-l1600.jpg",
    "e": "Unlimited",
    "cd": "Vaporeon ☆",
    "gc": 1
@@ -346,7 +547,7 @@
   },
   {
    "i": "ebay:206571606994",
-   "t": "2006 Pokemon Flareon Gold Star Japanese Play Promo 30000 PTS. S #024 PSA 9 MINT",
+   "t": "2006 Pokemon Flareon Gold Star Japanese Play Promo 30000 PTS S #024 PSA 9 MINT",
    "u": "https://www.ebay.es/itm/206571606994",
    "p": 61999.0,
    "s": "eBay",
@@ -407,6 +608,27 @@
    "gc": 1
   },
   {
+   "i": "ebay:377677066781",
+   "t": "2005 POKEMON JAPANESE FLAREON PLAY PROMO 30,000 PTS GOLD STAR CGC 10 07 variant",
+   "u": "https://www.ebay.es/itm/377677066781",
+   "p": 138632.16,
+   "o": "USD 150000.00",
+   "s": "eBay",
+   "r": "AM",
+   "c": "US",
+   "g": "CGC 10",
+   "gr": "CGC",
+   "sa": "buy",
+   "n": 1,
+   "k": [
+    "Flareon"
+   ],
+   "f": "2026-12-13T19:54+01:00",
+   "x": "https://i.ebayimg.com/images/g/5zAAAOSwpa5m8zfP/s-l225.jpg",
+   "cd": "Flareon ☆",
+   "gc": 1
+  },
+  {
    "i": "gempire:alt_auction-house:alt:e92861b3-d7d8-4d53-b98d-1468d9335292",
    "t": "2005 Pokemon Play Promo Japanese 50000 Exp Points Gold Star Holo Espeon #25 PSA 9",
    "u": "https://alt.xyz/itm/e92861b3-d7d8-4d53-b98d-1468d9335292",
@@ -453,10 +675,32 @@
    "gc": 1
   },
   {
+   "i": "ebay:307303940136",
+   "t": "2005 POKEMON JAPANESE PLAY PROMO #024 FLAREON GOLD STAR PSA 10",
+   "u": "https://www.ebay.es/itm/307303940136",
+   "p": 294824.4,
+   "o": "USD 319000.00",
+   "s": "eBay",
+   "r": "AM",
+   "c": "US",
+   "g": "PSA 10",
+   "gr": "PSA",
+   "sa": "buy",
+   "n": 1,
+   "k": [
+    "Flareon"
+   ],
+   "f": "2026-12-13T19:54+01:00",
+   "x": "https://i.ebayimg.com/images/g/2T0AAeSwAwZq65J4/s-l225.jpg",
+   "e": "Unlimited",
+   "cd": "Flareon ☆",
+   "gc": 1
+  },
+  {
    "i": "cardmarket:765686",
    "t": "Flareon Gold Star",
    "u": "https://www.cardmarket.com/es/Pokemon/Products/Search?searchString=Flareon%20Gold%20Star",
-   "p": 399000.0,
+   "p": 499000.0,
    "s": "Cardmarket",
    "r": "EU",
    "g": "PSA 9",
@@ -465,12 +709,12 @@
    "k": [
     "Flareon"
    ],
-   "f": "2026-11-07",
-   "x": "https://i.ebayimg.com/images/g/6xkAAeSw6N9qsPar/s-l1600.jpg",
+   "f": "2026-12-12",
+   "x": "https://i.ebayimg.com/images/g/5zAAAOSwpa5m8zfP/s-l225.jpg",
    "e": "Unlimited",
    "cd": "Flareon ☆",
    "gc": 1,
-   "cmt": "desde 399.000,00 € · tendencia 399,99 €"
+   "cmt": "desde 499.000,00 € · tendencia 1.300,00 €"
   },
   {
    "i": "ebay:900065856238",
