@@ -104,7 +104,7 @@
  "mercari:m28805062693": {
   "verdict": "wrong"
  },
- "snkrdunk:snkr51233199": {
+ "mercari:m14090360747": {
   "verdict": "wrong"
  },
  "snkrdunk:snkr51863713": {
@@ -126,9 +126,6 @@
   "verdict": "wrong"
  },
  "snkrdunk:snkr50404162": {
-  "verdict": "wrong"
- },
- "snkrdunk:snkr50542118": {
   "verdict": "wrong"
  },
  "snkrdunk:snkr51080208": {
@@ -192,6 +189,57 @@
   "verdict": "wrong"
  },
  "ebay:366768379817": {
+  "verdict": "wrong"
+ },
+ "ebay:800955504897": {
+  "verdict": "wrong"
+ },
+ "rakuma:4c61e8654d37b3a72d9bcc3f8aa0f330": {
+  "verdict": "wrong"
+ },
+ "ebay:800995770231": {
+  "verdict": "wrong"
+ },
+ "ebay:860131421063": {
+  "verdict": "wrong"
+ },
+ "ebay:377687011261": {
+  "verdict": "wrong"
+ },
+ "ebay:860211990012": {
+  "verdict": "wrong"
+ },
+ "ebay:860221896317": {
+  "verdict": "wrong"
+ },
+ "ebay:407361050229": {
+  "verdict": "wrong"
+ },
+ "ebay:800452825768": {
+  "verdict": "wrong"
+ },
+ "ebay:960299849339": {
+  "verdict": "wrong"
+ },
+ "ebay:307308050537": {
+  "verdict": "wrong"
+ },
+ "mercari:2JaMF5KQdXMz6khjALF4ut": {
+  "verdict": "wrong"
+ },
+ "mercari:m39728931765": {
+  "verdict": "wrong"
+ },
+ "mercari:m85697650364": {
+  "verdict": "wrong"
+ },
+ "ebay:880147787769": {
+  "verdict": "wrong"
+ },
+ "ebay:960188391265": {
+  "verdict": "wrong"
+ },
+ "snkrdunk:snkr53864990": {
   "verdict": "wrong"
  }
 }
