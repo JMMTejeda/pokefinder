@@ -1,8 +1,8 @@
 {
  "label": "Minun play Pokemon card",
- "status": "running",
- "progress": 15,
- "message": "Buscando en los mercados…",
+ "status": "done",
+ "progress": 100,
+ "message": "Búsqueda terminada",
  "search": "q-minun-play-pokemon-card",
- "at": 1797192272421
+ "at": 1797192494862
 }
